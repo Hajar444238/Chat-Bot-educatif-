@@ -1,0 +1,27 @@
+question,reponse,categorie
+Bonjour,Bonjour ! Je suis votre assistant éducatif. Comment puis-je vous aider ?,salutation
+Salut,Salut ! Ravi de vous voir. Quelle matière souhaitez-vous étudier ?,salutation
+Hello,Hello ! Je suis là pour vous aider dans vos études !,salutation
+Au revoir,Au revoir ! Bon courage dans vos études !,aurevoir
+Bye,À bientôt ! Continue à apprendre !,aurevoir
+Merci,De rien ! Je suis là pour ça !,remerciement
+Merci beaucoup,Avec plaisir ! N'hésitez pas si vous avez d'autres questions.,remerciement
+Comment résoudre une équation,Pour résoudre une équation il faut isoler la variable. Par exemple : 2x + 5 = 15. On soustrait 5 : 2x = 10. Puis on divise par 2 : x = 5.,mathematiques
+Aide en mathématiques,Je peux vous aider en maths ! Quel domaine vous intéresse : algèbre géométrie ou calcul ?,mathematiques
+Explique l'algèbre,L'algèbre utilise des lettres pour représenter des nombres inconnus. C'est la base pour résoudre des équations !,mathematiques
+Aide en français,Le français est une belle langue ! Que souhaitez-vous améliorer : grammaire orthographe ou conjugaison ?,francais
+Comment conjuguer,Pour conjuguer un verbe identifiez d'abord son groupe (1er 2e ou 3e). Les verbes du 1er groupe en -er sont les plus réguliers.,francais
+Grammaire française,La grammaire française a des règles précises. Quelle règle vous intéresse ? Accord des participes pluriel ponctuation ?,francais
+Qu'est-ce que la photosynthèse,La photosynthèse est le processus par lequel les plantes transforment la lumière du soleil en énergie. Elles utilisent CO2 et eau pour produire du glucose et de l'oxygène.,sciences
+Aide en sciences,Les sciences sont passionnantes ! Je peux vous aider en physique chimie ou biologie. Quel sujet vous intéresse ?,sciences
+Explique la physique,La physique étudie les lois de la nature : mouvement énergie forces lumière. Par exemple les lois de Newton expliquent le mouvement des objets.,sciences
+Histoire de France,L'histoire de France est riche ! De Charlemagne à la Révolution française jusqu'à aujourd'hui. Quelle période vous intéresse ?,histoire
+Révolution française,La Révolution française (1789-1799) a transformé la monarchie absolue en république. Elle a apporté les principes de liberté égalité fraternité.,histoire
+Aide en géographie,La géographie étudie notre planète. Il y a 7 continents et 5 océans. Quel sujet vous intéresse : pays capitales reliefs ?,geographie
+Capitales du monde,Je peux vous aider avec les capitales ! Par exemple : Paris (France) Londres (Royaume-Uni) Tokyo (Japon). Quel pays vous intéresse ?,geographie
+Comment mieux étudier,Voici des conseils : 1) Faites des pauses régulières 2) Créez des fiches de révision 3) Enseignez ce que vous apprenez 4) Dormez suffisamment.,conseils
+Techniques de mémorisation,Pour mieux mémoriser : utilisez des moyens mnémotechniques pratiquez régulièrement variez vos méthodes et testez-vous !,conseils
+Comment se concentrer,Pour vous concentrer : éliminez les distractions fixez des objectifs clairs travaillez par sessions de 25 min (Pomodoro) et récompensez-vous !,conseils
+Je suis découragé,Ne vous découragez pas ! Chaque expert a été débutant. Avancez pas à pas célébrez vos victoires et rappelez-vous pourquoi vous avez commencé !,motivation
+C'est trop difficile,Les difficultés font partie de l'apprentissage. Vous êtes plus fort que vous pensez ! Faites une pause puis recommencez avec une nouvelle approche.,motivation
+Je n'y arrive pas,Je crois en vous ! L'échec est une étape vers la réussite. Découpez votre objectif en petites tâches. Vous pouvez y arriver !,motivation

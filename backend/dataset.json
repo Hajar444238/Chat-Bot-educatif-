@@ -1,0 +1,185 @@
+{
+  "intents": [
+    {
+      "tag": "salutation",
+      "patterns": [
+        "Bonjour",
+        "Salut",
+        "Hello",
+        "Coucou",
+        "Bonsoir",
+        "Hey",
+        "Hi",
+        "Yo"
+      ],
+      "responses": [
+        "Bonjour ! Je suis votre assistant éducatif. Comment puis-je vous aider aujourd'hui ?",
+        "Salut ! Ravi de vous voir. Quelle matière souhaitez-vous étudier ?",
+        "Hello ! Je suis là pour vous aider dans vos études. Posez-moi vos questions !"
+      ]
+    },
+    {
+      "tag": "aurevoir",
+      "patterns": [
+        "Au revoir",
+        "Bye",
+        "À plus",
+        "Salut",
+        "Ciao",
+        "À bientôt",
+        "Je dois y aller"
+      ],
+      "responses": [
+        "Au revoir ! Bon courage dans vos études !",
+        "À bientôt ! N'hésitez pas à revenir si vous avez d'autres questions.",
+        "Bye ! Continue à apprendre et à grandir !"
+      ]
+    },
+    {
+      "tag": "remerciement",
+      "patterns": [
+        "Merci",
+        "Merci beaucoup",
+        "Merci bien",
+        "Thanks",
+        "Super merci",
+        "C'est gentil"
+      ],
+      "responses": [
+        "De rien ! Je suis là pour ça !",
+        "Avec plaisir ! N'hésitez pas si vous avez d'autres questions.",
+        "Content d'avoir pu vous aider !"
+      ]
+    },
+    {
+      "tag": "mathematiques",
+      "patterns": [
+        "Comment résoudre une équation",
+        "Explique moi les maths",
+        "J'ai besoin d'aide en mathématiques",
+        "Comment calculer",
+        "Aide moi avec les nombres",
+        "Formule mathématique",
+        "Géométrie",
+        "Algèbre"
+      ],
+      "responses": [
+        "Les mathématiques sont fascinantes ! Pour résoudre une équation, il faut isoler la variable. Par exemple : 2x + 5 = 15, on soustrait 5 des deux côtés : 2x = 10, puis on divise par 2 : x = 5. Quelle type d'équation souhaitez-vous résoudre ?",
+        "Je peux vous aider en maths ! Quel domaine vous intéresse : algèbre, géométrie, calcul ou statistiques ?",
+        "Les mathématiques nécessitent de la pratique. Donnez-moi un exemple de problème et je vous guiderai pas à pas !"
+      ]
+    },
+    {
+      "tag": "francais",
+      "patterns": [
+        "Aide en français",
+        "Grammaire française",
+        "Comment écrire",
+        "Conjugaison",
+        "Orthographe",
+        "Règles de français",
+        "Littérature"
+      ],
+      "responses": [
+        "Le français est une belle langue ! Que souhaitez-vous améliorer : la grammaire, l'orthographe, la conjugaison ou la rédaction ?",
+        "Je peux vous aider avec les règles de français. Par exemple, pour la conjugaison, rappelez-vous que les verbes du 1er groupe se terminent en -er (sauf aller). Quelle difficulté rencontrez-vous ?",
+        "La maîtrise du français demande de la pratique. Posez-moi vos questions sur la grammaire, l'orthographe ou la littérature !"
+      ]
+    },
+    {
+      "tag": "sciences",
+      "patterns": [
+        "Explique moi la physique",
+        "Biologie",
+        "Chimie",
+        "Sciences naturelles",
+        "Comment fonctionne",
+        "Qu'est-ce que la photosynthèse",
+        "Lois de Newton"
+      ],
+      "responses": [
+        "Les sciences sont passionnantes ! La photosynthèse, par exemple, est le processus par lequel les plantes transforment la lumière en énergie. Quel domaine scientifique vous intéresse ?",
+        "Je peux vous expliquer des concepts en physique, chimie ou biologie. Quelle question avez-vous ?",
+        "Les sciences nous aident à comprendre le monde. Voulez-vous explorer la physique, la chimie ou la biologie ?"
+      ]
+    },
+    {
+      "tag": "histoire",
+      "patterns": [
+        "Histoire du monde",
+        "Dates historiques",
+        "Guerre mondiale",
+        "Révolution française",
+        "Histoire de France",
+        "Événements historiques"
+      ],
+      "responses": [
+        "L'histoire nous permet de comprendre notre présent. La Révolution française (1789) a marqué un tournant majeur. Quelle période historique vous intéresse ?",
+        "Je peux vous parler de différentes périodes : Antiquité, Moyen Âge, Renaissance, Temps modernes. Laquelle vous intéresse ?",
+        "L'histoire est riche en événements fascinants. Quel sujet historique souhaitez-vous explorer ?"
+      ]
+    },
+    {
+      "tag": "geographie",
+      "patterns": [
+        "Géographie",
+        "Capitales du monde",
+        "Pays",
+        "Continents",
+        "Où se trouve",
+        "Relief",
+        "Climat"
+      ],
+      "responses": [
+        "La géographie étudie notre planète. Il y a 7 continents et 5 océans. Quel pays ou région vous intéresse ?",
+        "Je peux vous aider avec les capitales, les pays, les reliefs ou le climat. Que souhaitez-vous apprendre ?",
+        "La Terre est fascinante avec sa diversité géographique. Quelle question avez-vous sur la géographie ?"
+      ]
+    },
+    {
+      "tag": "conseils_etude",
+      "patterns": [
+        "Comment mieux étudier",
+        "Conseils pour apprendre",
+        "Méthodes d'apprentissage",
+        "Comment mémoriser",
+        "Techniques de révision",
+        "Comment se concentrer"
+      ],
+      "responses": [
+        "Voici quelques conseils : 1) Faites des pauses régulières (technique Pomodoro), 2) Créez des fiches de révision, 3) Enseignez ce que vous apprenez à quelqu'un, 4) Dormez suffisamment. Quelle difficulté rencontrez-vous ?",
+        "Pour mieux mémoriser : utilisez des moyens mnémotechniques, pratiquez régulièrement, variez vos méthodes d'apprentissage et testez-vous souvent !",
+        "La concentration demande de la pratique. Éliminez les distractions, fixez-vous des objectifs clairs et récompensez-vous après vos sessions d'étude !"
+      ]
+    },
+    {
+      "tag": "motivation",
+      "patterns": [
+        "Je suis découragé",
+        "Pas motivé",
+        "C'est trop difficile",
+        "Je n'y arrive pas",
+        "J'abandonne",
+        "C'est compliqué"
+      ],
+      "responses": [
+        "Ne vous découragez pas ! Chaque expert a été un débutant un jour. Avancez pas à pas, célébrez vos petites victoires et rappelez-vous pourquoi vous avez commencé !",
+        "Les difficultés font partie de l'apprentissage. Vous êtes plus fort que vous ne le pensez. Faites une pause, puis recommencez avec une approche différente !",
+        "Je crois en vous ! L'échec n'est qu'une étape vers la réussite. Découpez votre objectif en petites tâches réalisables. Vous pouvez y arriver !"
+      ]
+    },
+    {
+      "tag": "default",
+      "patterns": [
+        "Autre chose",
+        "Je ne sais pas",
+        "Question diverse"
+      ],
+      "responses": [
+        "Je n'ai pas bien compris votre question. Pouvez-vous la reformuler ? Je peux vous aider en mathématiques, français, sciences, histoire, géographie ou vous donner des conseils d'étude.",
+        "Désolé, je ne suis pas sûr de comprendre. Posez-moi une question sur les matières scolaires ou demandez-moi des conseils pour mieux apprendre !",
+        "Je suis là pour vous aider dans vos études. Quelle matière vous intéresse : maths, français, sciences, histoire ou géographie ?"
+      ]
+    }
+  ]
+}

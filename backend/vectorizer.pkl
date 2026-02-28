@@ -1,0 +1,130 @@
+import json
+import pickle
+import numpy as np
+import nltk
+from nltk.stem import SnowballStemmer
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.naive_bayes import MultinomialNB
+from sklearn.model_selection import train_test_split
+
+# Télécharger les ressources NLTK nécessaires
+try:
+    nltk.data.find('tokenizers/punkt')
+except LookupError:
+    nltk.download('punkt')
+
+try:
+    nltk.data.find('tokenizers/punkt_tab')
+except LookupError:
+    nltk.download('punkt_tab')
+
+# Initialisation
+stemmer = SnowballStemmer('french')
+words = []
+classes = []
+documents = []
+ignore_words = ['?', '!', '.', ',']
+
+# Charger le dataset
+with open('dataset.json', 'r', encoding='utf-8') as f:
+    intents = json.load(f)
+
+# Préparer les données
+for intent in intents['intents']:
+    for pattern in intent['patterns']:
+        # Tokeniser chaque mot
+        w = nltk.word_tokenize(pattern.lower())
+        words.extend(w)
+        # Ajouter aux documents
+        documents.append((w, intent['tag']))
+        # Ajouter à la liste des classes
+        if intent['tag'] not in classes:
+            classes.append(intent['tag'])
+
+# Stemmer et supprimer les doublons
+words = [stemmer.stem(w.lower()) for w in words if w not in ignore_words]
+words = sorted(list(set(words)))
+classes = sorted(list(set(classes)))
+
+print(f"{len(documents)} documents")
+print(f"{len(classes)} classes: {classes}")
+print(f"{len(words)} mots uniques stemmés")
+
+# Créer les données d'entraînement
+training = []
+output_empty = [0] * len(classes)
+
+for doc in documents:
+    bag = []
+    pattern_words = [stemmer.stem(word.lower()) for word in doc[0]]
+    
+    for w in words:
+        bag.append(1) if w in pattern_words else bag.append(0)
+    
+    output_row = list(output_empty)
+    output_row[classes.index(doc[1])] = 1
+    
+    training.append([bag, output_row])
+
+# Mélanger et convertir en array numpy
+np.random.shuffle(training)
+training = np.array(training, dtype=object)
+
+train_x = np.array(list(training[:, 0]))
+train_y = np.array(list(training[:, 1]))
+
+print(f"Données d'entraînement créées: {len(train_x)} échantillons")
+
+# Entraîner le modèle avec Naive Bayes
+model = MultinomialNB()
+model.fit(train_x, train_y)
+
+print("Modèle entraîné avec succès!")
+
+# Sauvegarder le modèle et les métadonnées
+model_data = {
+    'model': model,
+    'words': words,
+    'classes': classes
+}
+
+with open('model.pkl', 'wb') as f:
+    pickle.dump(model_data, f)
+
+print("Modèle sauvegardé dans model.pkl")
+
+# Tester le modèle
+def predict_class(sentence):
+    sentence_words = nltk.word_tokenize(sentence.lower())
+    sentence_words = [stemmer.stem(word.lower()) for word in sentence_words]
+    
+    bag = [0] * len(words)
+    for s in sentence_words:
+        for i, w in enumerate(words):
+            if w == s:
+                bag[i] = 1
+    
+    res = model.predict([bag])[0]
+    results = [[i, r] for i, r in enumerate(res) if r > 0]
+    results.sort(key=lambda x: x[1], reverse=True)
+    
+    return_list = []
+    for r in results[:3]:
+        return_list.append({"intent": classes[r[0]], "probability": str(r[1])})
+    
+    return return_list
+
+# Tests
+test_sentences = [
+    "Bonjour",
+    "Comment résoudre une équation",
+    "J'ai besoin d'aide en français",
+    "Merci beaucoup"
+]
+
+print("\n=== Tests du modèle ===")
+for test in test_sentences:
+    result = predict_class(test)
+    print(f"\n'{test}' -> {result[0]['intent']} (confiance: {result[0]['probability']})")
+
+print("\n✅ Entraînement terminé avec succès!")
